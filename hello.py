@@ -7,3 +7,7 @@ def greet_user():
 
 if __name__ == "__main__":
    greet_user()
+import config
+
+def say_hello(name):
+   print(f"Hello, {name} from {config.APP_NAME}!")
