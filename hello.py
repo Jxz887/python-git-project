@@ -1,5 +1,8 @@
+import datetime 
 def say_hello(name):
+   now = datetime.datetime.now()
    print(f"Hello, {name}!")
+   print(f"Today is {now.strftime('%Y-%m-%d')}.")
 
 def greet_user():
    name = input("Please enter your name: ")
