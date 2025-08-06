@@ -1,5 +1,7 @@
 def say_hello(name):
    print(f"Hello, {name}!")
+   print(f"Goodbye, {name} from {config.APP_NAME}!") # แก้ไขเป็น 'Goodbye'
+   print(f"Today is {now.strftime('%Y-%m-%d')}.")
 
 def greet_user():
    name = input("Please enter your name: ")
